@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Registration form </title>
+    </head>
+    <body>
+        <h3> Registration form </h3>
+
+        <form action="main.py">       <!-- fetch data from backend-->
+        <main>
+            
+            <input type="text" placeholder="username">
+            <br>
+            <br>
+            <input type="password" placeholder="password">
+
+            <br>
+ 
+            <h3> Select your Branch </h3>
+
+            <label for="ID 1">
+                <input type="radio" value="CSE" name="class" id="ID 1"> CSE
+            </label>
+
+            <br> 
+            <br>
+
+            <label for="ID 2">
+                <input type="radio" value="ETC" name="class" id="ID 2"> ETC
+            </label>
+
+            <br>
+            <br>
+
+            <lable for="ID 3">                
+                <input type="radio" value="ELECT." name="class" id="ID 3"> ELECT.
+            </lable>
+
+            <br>
+            <br>
+
+            <h3> Choose your favourite programming language </h3>
+
+            <label for="Python">
+                <input type="checkbox" value="Python" name="Programming lang" id="100"> Python
+            </label>
+
+            <br>
+            <br>
+
+            <label for="Java">
+                <input type="checkbox" value="Java" name="Programming lang" id="101"> Java
+            </label>
+
+            <br>
+            <br>
+
+            <label for="JavaScript">
+                <input type="checkbox" value="JavaScript" name="Programming language" id="102"> JavaScript
+            </label>
+
+            <br>
+            <br>
+
+            <label for="GO">
+                <input type="checkbox" value="GO" name="Programming language" id="103"> GO
+            </label>
+
+            <br>
+            <br>
+
+            <label for="C">
+                <input type="checkbox" value="C" name="Programming language" id="104"> C 
+            </label>
+            
+            <br>
+            <br>
+
+            <label for="Rust">
+                <input type="checkbox" value="Rust" value="Rust" name="Programming language" id="105"> Rust
+            </label>
+
+
+        </main>
+
+        <br>
+
+        <h3> Select your city </h3>
+
+        <select name="city" id="city">
+            <option value="Delhi"> Delhi </option>
+            <option value="Bhubaneswar"> Bhubaneswar </option>
+            <option value="Mumbai"> Mumbai </option>
+            <option value="Pune"> Pune </option>
+            <option value="Banglore"> Banglore </option>
+        </select>
+
+        <br>
+        <br>
+
+        <textarea name="feedback" id="101" placeholder="Please write your valuable feedback here" rows="5">Feedback</textarea>
+
+        <br>
+        <input type="submit" value="submit">
+        
+        </form>
+    </body>
+</html>
